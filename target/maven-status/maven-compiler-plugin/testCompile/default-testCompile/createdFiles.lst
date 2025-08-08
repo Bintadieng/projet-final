@@ -1,0 +1,4 @@
+com\boutique\security\JwtUtilsTest.class
+com\boutique\controller\ProduitControllerTest.class
+com\boutique\controller\AuthControllerTest.class
+com\boutique\service\ProduitServiceTest.class
